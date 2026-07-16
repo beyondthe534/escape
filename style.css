@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{scroll-behavior: smooth;}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding:0 20px;
+}
+
+section{
+  scroll-margin-top:60px;
+
+
+}
+
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(161, 60, 60);
+
+    font-family: "Antonio", sans-serif;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-family: "Bowlby One SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    text-align: center;
+    width: 100%;
+    height: 50vh;
+    border-radius: 8px;
+
+
+    background-image: url(img/hero-background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+
+.hero h1,
+.hero p {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-family: "Bowlby One SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #eed8d8;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #eed8d8;
+}
+
+.about {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    text-align: center;
+    width: 100%;
+    height: 30vh;
+    border-radius: 8px;
+
+    background-image: url(img/about-background.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.about::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.about h3,
+.about p{
+    position: relative;
+    z-index: 1;
+}
+
+.about-inner h2{color: rgb(161, 60, 60);
+
+    font-family: "Antonio", sans-serif;
+
+    margin: 100px 0;
+border-bottom: 1px solid rgb(155, 154, 154);}
+.about h3 {
+    gap: 30px;
+    font-family: "Bowlby One SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(204, 89, 89);
+}
+
+.about p {
+    font-size: 20px;
+    color: rgb(235, 210, 194);
+}
+
+.product-inner h2 {
+    color: rgb(161, 60, 60);
+
+    font-family: "Antonio", sans-serif;
+
+    margin: 100px 0;
+    border-bottom: 1px solid rgb(155, 154, 154);
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    position:relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:20px;
+   
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.product-card img{ object-fit: contain;
+    object-position: center;
+width:100%;
+height:150px;}
+
+
+.mobile-order-btn{position:absolute;
+bottom:10px;
+right:10px;
+font-size: 30px;}
+
+.product-card:hover{transform:translateY(-5px) scale(1.05);
+box-shadow:0 8px 15px rgba(0,0,0,0.3);}
+
+.product-card h3, .product-card h4{color:rgb(180, 180, 180)}
+
+.form{display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+gap:30px;
+}
+
+label{color :rgb(95, 85, 85);
+}
+
+.contact-inner h2{color: rgb(161, 60, 60);
+
+    font-family: "Antonio", sans-serif;
+
+    margin: 100px 0;
+
+border-bottom: 1px solid rgb(155, 154, 154);}
+
+input{outline:none;
+padding:20px;
+width:300px;
+height:8px;
+border:none;
+background-color:rgba(255, 228, 196, 0.3);}
+
+textarea{outline:none;
+padding:20px;
+width:300px;
+height:80px;
+border:none;
+background-color:rgba(255, 228, 196, 0.3)}
+
+input:focus, textarea:focus{border:2px solid rgb(255, 166, 0)}
+
+.form p{color:rgb(180, 102, 49);}
+
+.info{display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;}
+
+
+
+.form-btn{margin-top:30px;
+border:none;
+background-color:rgb(248, 133, 91);
+color:azure;
+width:100px;
+padding:20px;
+text-align:center;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;}
+
+.form-btn:hover{transform:translateY(-5px) scale(1.05);
+box-shadow:0 8px 15px rgba(0,0,0,0.3);}
+
+.cta-inner{display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+margin-top: 50px;
+
+background-image:url(img/cta-background.jpg);
+background-size:cover;
+background-position:center;
+position:relative;
+width:100%;
+height:50vh;
+border-radius: 8px;}
+
+.cta-inner::before{content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background: rgba(0,0,0,0.2);
+border-radius: 8px;}
+
+.cta-inner h2, .cta-inner p, .cta-btn{position:relative;
+z-index:1;}
+
+.cta-inner h2{color: rgb(255, 51, 0);
+
+    font-family: "Antonio", sans-serif;
+}
+
+.cta-inner p{color: rgb(255, 164, 142);
+font-size:20px;
+padding:20px 0;}
+
+.cta-btn{margin-top:30px;
+border:none;
+background-color:rgba(212, 99, 58, 0.726);
+color:azure;
+width:100px;
+padding:20px;
+text-align:center;
+border-radius:15px;
+cursor:pointer;
+transition:0.3s;}
+
+.cta-btn:hover{transform:translateY(-5px) scale(1.05);
+box-shadow:0 8px 15px rgba(0,0,0,0.3);}
+
+footer{margin-top:50px;
+background-color:rgb(209, 138, 138);
+text-align:center;
+}
+
+.footer-nav{display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+padding:20px 0;
+font-size:18px;}
+
+footer p{padding-bottom: 5px;
+color:rgb(211, 162, 162);}
+
+
+@media(max-width:768px){
+
+  .header-inner{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul{
+    gap: 15px;
+  }
+
+
+    .hero h1{font-size:24px;}
+.about{height:auto;
+padding:40px 20px;}
+.about p{font-size:14px;}
+.product-card h3{font-size:16px;}
+.product-card h4{font-size:14px;}
+
+.product-list{grid-template-columns:1fr;}
+
+.cta-inner{background-position: right center;
+height:auto;
+padding:40px 20px;}}
